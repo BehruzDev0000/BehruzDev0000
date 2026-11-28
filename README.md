@@ -1,21 +1,40 @@
 # Behruz Toshpulatov
 
-**Backend Developer · Node.js · TypeScript · NestJS · PostgreSQL**
+**Backend Developer · Node.js, TypeScript & NestJS**  
+Tashkent, Uzbekistan · Open to backend engineering roles
 
-I'm based in Tashkent, Uzbekistan. I build REST APIs and event-driven services with NestJS, PostgreSQL, RabbitMQ and Docker. I'm open to junior backend roles and remote opportunities.
+I build API-backed products with PostgreSQL, from request validation and access control to transactions and event-driven workflows. The projects below include code, setup instructions and concrete behavior you can inspect.
 
-## Featured projects
+---
 
-| Project | What to look at |
+## Selected projects
+
+### [Order, Payment & Notification Services](https://github.com/BehruzDev0000/microservices)
+
+Three NestJS services communicate through RabbitMQ. Each service owns its PostgreSQL database, and Docker Compose starts the local infrastructure.
+
+**Start here** · [Architecture and setup](https://github.com/BehruzDev0000/microservices#architecture) · [Walk through an order, payment and notification](https://github.com/BehruzDev0000/microservices#test-complete-order-flow)
+
+### [Airways Booking API](https://github.com/BehruzDev0000/airways)
+
+A REST API for flights, seats and tickets. When two requests try to book the same seat, a PostgreSQL row lock serializes the writes. The ticket, balance debit and ledger entry are committed in one transaction. An integration test checks that only one ticket and one charge are created.
+
+**Start here** · [Run the API and open Swagger](https://github.com/BehruzDev0000/airways#run-locally) · [Read the booking integration test](https://github.com/BehruzDev0000/airways/blob/main/test/tickets.e2e-spec.ts)
+
+### [ERP Dashboard](https://github.com/BehruzDev0000/ERPFront)
+
+A React and TypeScript admin dashboard connected to a NestJS and PostgreSQL backend. The dashboard source and demo are public. The backend repository is private.
+
+**Start here** · [View the frontend source](https://github.com/BehruzDev0000/ERPFront) · [Open the dashboard demo](https://erp-front-flame.vercel.app)
+
+## Technical toolkit
+
+| Area | Tools and practices |
 | --- | --- |
-| [Order, payment and notification services](https://github.com/BehruzDev0000/microservices) | Three NestJS services with separate PostgreSQL databases and RabbitMQ messaging. Start with the [Docker setup](https://github.com/BehruzDev0000/microservices#quick-start-with-docker) and [order-flow walkthrough](https://github.com/BehruzDev0000/microservices#test-complete-order-flow). |
-| [Airways Booking API](https://github.com/BehruzDev0000/airways) | NestJS and PostgreSQL API for flights, seats and tickets. The README shows where to find Swagger and how to check the booking rules. |
-| [ERP dashboard](https://github.com/BehruzDev0000/ERPFront) | React and TypeScript frontend for an ERP system. [Open the deployed dashboard](https://erp-front-flame.vercel.app). The API repository is private. |
-
-## More projects
-
-- [Hospital Management API](https://github.com/BehruzDev0000/Hospital) — NestJS API for hospital records and appointments.
-- [JS-Todo](https://github.com/BehruzDev0000/JS-Todo) — JavaScript app with a Vercel API.
+| API development | Node.js, TypeScript, NestJS, REST, Swagger/OpenAPI |
+| Data | PostgreSQL, Sequelize, relational modeling, transactions |
+| Messaging & development | RabbitMQ, Docker Compose |
+| Verification | Jest, Supertest, PostgreSQL integration tests, GitHub Actions |
 
 ## Contact
 
