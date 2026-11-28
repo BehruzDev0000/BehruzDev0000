@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="286" viewBox="0 0 960 286" role="img" aria-labelledby="title desc">
+  <title id="title">Behruz Toshpulatov · Backend Developer</title>
+  <desc id="desc">Node.js, TypeScript and NestJS. An illustration of an order progressing through payment to notification.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0b1728"/>
+      <stop offset="1" stop-color="#132c41"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .packet { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .first { animation: packet 2.1s ease-in-out 2; }
+      .second { animation: packet 2.1s ease-in-out .42s 2; }
+    }
+    @keyframes packet {
+      0% { opacity: 0; transform: translateX(0); }
+      14% { opacity: 1; }
+      66% { opacity: 1; }
+      81%, 100% { opacity: 0; transform: translateX(144px); }
+    }
+  </style>
+  <rect x="1" y="1" width="958" height="284" rx="25" fill="url(#surface)" stroke="#315268" stroke-width="2"/>
+  <path d="M58 160H902" stroke="#30516a"/>
+  <text x="58" y="52" fill="#8eeada" font-size="18" font-weight="700" letter-spacing="3">BACKEND DEVELOPER</text>
+  <text x="56" y="109" fill="#f1f8fc" font-size="55" font-weight="750">Behruz Toshpulatov</text>
+  <text x="58" y="139" fill="#bbcddd" font-size="22">Node.js · TypeScript · NestJS · PostgreSQL</text>
+  <g aria-hidden="true">
+    <path d="M226 222h155m198 0h145" fill="none" stroke="#54758a" stroke-width="2"/>
+    <path d="m372 216 8 6-8 6m346-12 8 6-8 6" fill="none" stroke="#8eeada" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="packet first" cx="232" cy="222" r="5" fill="#8eeada"/>
+    <circle class="packet second" cx="583" cy="222" r="5" fill="#8eeada"/>
+  </g>
+  <g fill="#132538" stroke="#41657e" stroke-width="2">
+    <rect x="58" y="196" width="168" height="52" rx="11"/>
+    <rect x="394" y="196" width="185" height="52" rx="11"/>
+    <rect x="734" y="196" width="168" height="52" rx="11"/>
+  </g>
+  <g fill="#ecf7ff" text-anchor="middle" font-size="23" font-weight="650">
+    <text x="142" y="230">Order</text>
+    <text x="486" y="230">Payment</text>
+    <text x="818" y="230">Notification</text>
+  </g>
+</svg>

@@ -1,11 +1,10 @@
-# Behruz Toshpulatov
+![Behruz Toshpulatov, backend developer. Order events progress through payment to notification.](./assets/backend-profile.svg)
 
-**Backend Developer · Node.js, TypeScript & NestJS**  
-Tashkent, Uzbekistan · Open to backend engineering roles
+**Tashkent, Uzbekistan · Open to backend engineering roles**
 
-I build API-backed products with PostgreSQL, from request validation and access control to transactions and event-driven workflows. The projects below include code, setup instructions and concrete behavior you can inspect.
+[LinkedIn](https://linkedin.com/in/behruzdeveloper) · [Email](mailto:behruzdev0000@gmail.com) · [Telegram](https://t.me/behruzdeveloper) · [Instagram](https://www.instagram.com/behruzdeveloper/)
 
----
+I build APIs with NestJS and PostgreSQL. My projects cover access control, transaction boundaries and services that communicate through events.
 
 ## Selected projects
 
@@ -35,7 +34,3 @@ A React and TypeScript admin dashboard connected to a NestJS and PostgreSQL back
 | Data | PostgreSQL, Sequelize, relational modeling, transactions |
 | Messaging & development | RabbitMQ, Docker Compose |
 | Verification | Jest, Supertest, PostgreSQL integration tests, GitHub Actions |
-
-## Contact
-
-[LinkedIn](https://linkedin.com/in/behruzdeveloper) · [Email](mailto:behruzdev0000@gmail.com)
