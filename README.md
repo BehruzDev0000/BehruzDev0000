@@ -1,10 +1,18 @@
-![Behruz Toshpulatov, backend developer. Order events progress through payment to notification.](./assets/backend-profile.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/backend-hero.png">
+  <img src="./assets/backend-hero.gif" alt="Behruz Toshpulatov, backend developer. Three data blocks orbit a central server." width="920" height="294">
+</picture>
 
 **Tashkent, Uzbekistan · Open to backend engineering roles**
 
-[LinkedIn](https://linkedin.com/in/behruzdeveloper) · [Email](mailto:behruzdev0000@gmail.com) · [Telegram](https://t.me/behruzdeveloper) · [Instagram](https://www.instagram.com/behruzdeveloper/)
+<a href="https://linkedin.com/in/behruzdeveloper"><img src="./assets/linkedin.svg" alt="LinkedIn" height="33"></a>
+<a href="mailto:behruzdev0000@gmail.com"><img src="./assets/email.svg" alt="Email" height="33"></a>
+<a href="https://t.me/behruzdeveloper"><img src="./assets/telegram.svg" alt="Telegram" height="33"></a>
+<a href="https://www.instagram.com/behruzdeveloper/"><img src="./assets/instagram.svg" alt="Instagram" height="33"></a>
 
 I build APIs with NestJS and PostgreSQL. My projects cover access control, transaction boundaries and services that communicate through events.
+
+![Backend toolkit: NestJS APIs, PostgreSQL, RabbitMQ and Jest integration testing](./assets/toolkit.svg)
 
 ## Selected projects
 
@@ -34,3 +42,8 @@ A React and TypeScript admin dashboard connected to a NestJS and PostgreSQL back
 | Data | PostgreSQL, Sequelize, relational modeling, transactions |
 | Messaging & development | RabbitMQ, Docker Compose |
 | Verification | Jest, Supertest, PostgreSQL integration tests, GitHub Actions |
+
+## More code
+
+- [Hospital Management API](https://github.com/BehruzDev0000/Hospital) — NestJS API for patient records and appointments.
+- [JS-Todo](https://github.com/BehruzDev0000/JS-Todo) — JavaScript application with a Vercel API.

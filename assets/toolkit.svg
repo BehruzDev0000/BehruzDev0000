@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="88" viewBox="0 0 560 88">
+  <title>Backend toolkit</title>
+  <desc>APIs with NestJS, data with PostgreSQL, events with RabbitMQ, and tests with Jest.</desc>
+  <defs>
+    <rect id="tile" x="0.5" y="0.5" width="134" height="81" rx="11" fill="#132136" stroke="#3c5d74"/>
+  </defs>
+  <g font-family="system-ui, Segoe UI, sans-serif" font-size="13" font-weight="680" fill="#e7f1f8">
+    <g transform="translate(0 2)">
+      <use href="#tile"/>
+      <path d="m55 24-7 6 7 6m20-12 7 6-7 6m-8-14-4 15" fill="none" stroke="#80dfcc" stroke-width="2.1" stroke-linecap="round"/>
+      <text x="67" y="62" text-anchor="middle">NestJS · API</text>
+    </g>
+    <g transform="translate(141 2)">
+      <use href="#tile"/>
+      <g fill="none" stroke="#86ccff" stroke-width="2">
+        <ellipse cx="67" cy="24" rx="11" ry="4"/>
+        <path d="M56 24v11c0 5.3 22 5.3 22 0V24M56 29c0 5.3 22 5.3 22 0"/>
+      </g>
+      <text x="67" y="62" text-anchor="middle">PostgreSQL</text>
+    </g>
+    <g transform="translate(282 2)">
+      <use href="#tile"/>
+      <g fill="none" stroke="#f5b17a" stroke-width="2">
+        <circle cx="58" cy="29" r="4"/><circle cx="77" cy="23" r="4"/><circle cx="77" cy="35" r="4"/>
+        <path d="m62 28 11-4m-11 6 11 4"/>
+      </g>
+      <text x="67" y="62" text-anchor="middle">RabbitMQ</text>
+    </g>
+    <g transform="translate(423 2)">
+      <use href="#tile"/>
+      <rect x="55" y="18" width="24" height="23" rx="5" fill="none" stroke="#c6b4ff" stroke-width="2"/>
+      <path d="m61 30 4 4 8-9" fill="none" stroke="#c6b4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="67" y="62" text-anchor="middle">Jest · Tests</text>
+    </g>
+  </g>
+</svg>
